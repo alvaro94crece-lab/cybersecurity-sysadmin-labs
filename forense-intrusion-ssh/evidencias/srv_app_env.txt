@@ -1,0 +1,13 @@
+# /srv/app/.env  (copia recogida el 14/11, contrasenas tapadas por nosotros)
+NODE_ENV=production
+PORT=3000
+DB_HOST=127.0.0.1
+DB_USER=app
+DB_PASS=**********
+SMTP_HOST=smtp.mailgun.org
+SMTP_USER=postmaster@mg.ejemplo-web01.es
+SMTP_PASS=**********
+# acceso para el script de despliegue desde el portatil (TODO: quitar y usar clave)
+DEPLOY_HOST=web01.ejemplo-web01.es
+DEPLOY_USER=deploy
+DEPLOY_PASS=**********

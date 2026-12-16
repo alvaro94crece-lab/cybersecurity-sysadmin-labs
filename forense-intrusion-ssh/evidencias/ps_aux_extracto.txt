@@ -1,0 +1,8 @@
+# salida parcial de: ps aux --sort=-%cpu | head -8 (14/11 11:38)
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+deploy     23291  397  3.1 2433112 251880 ?      Sl   03:50 1832:10 ./.kswapd0 -c .c.json
+deploy      1187  2.1  4.8 1123456 389012 ?      Ssl  Nov10  98:22 node /srv/app/server.js
+root         598  0.0  0.0   6896  2780 ?        Ss   Nov10   0:01 /usr/sbin/cron -f
+root         431  0.0  0.1  15432  9120 ?        Ss   Nov10   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root           2  0.0  0.0      0     0 ?        S    Nov10   0:00 [kthreadd]
+root          61  0.0  0.0      0     0 ?        S    Nov10   0:00 [kswapd0]
