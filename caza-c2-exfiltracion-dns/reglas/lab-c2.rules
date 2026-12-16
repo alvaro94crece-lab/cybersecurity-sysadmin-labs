@@ -1,0 +1,19 @@
+# Reglas de Suricata para este lab. No son reglas "de produccion": estan
+# hechas a medida de lo que hemos visto en la captura, que es justo lo que
+# se hace tras un incidente (convertir lo aprendido en deteccion).
+#
+# Los sid 9000000+ estan en el rango que se suele reservar para reglas locales.
+
+# 1. El beacon: User-Agent que empieza como el de un navegador pero se corta
+#    antes del nombre del navegador, pidiendo siempre la misma ruta.
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"LAB posible beacon C2 - UA incompleto y ruta de status"; flow:established,to_server; http.user_agent; content:"Mozilla/5.0 (Windows NT 10.0|3b| Win64|3b| x64)"; endswith; http.uri; content:"/api/v2/status?id="; startswith; classtype:trojan-activity; sid:9000001; rev:1;)
+
+# 2. El servidor C2 mandando una orden (en vez del "idle" de siempre)
+alert http $EXTERNAL_NET any -> $HOME_NET any (msg:"LAB C2 envia una tarea al equipo"; flow:established,to_client; http.response_body; content:"|22|t|22 3a 22|task|22|"; classtype:trojan-activity; sid:9000002; rev:1;)
+
+# 3. Consultas DNS con una etiqueta larguisima en base32 (exfiltracion)
+#    Avisa una vez por minuto y por equipo, para no inundar de alertas.
+alert dns $HOME_NET any -> any any (msg:"LAB DNS con etiqueta base32 muy larga - posible exfiltracion"; dns.query; pcre:"/^[a-z2-7]{40,}\./"; threshold:type limit, track by_src, count 1, seconds 60; classtype:policy-violation; sid:9000003; rev:1;)
+
+# 4. Escaneo interno: muchos SYN a puertos de administracion en poco tiempo
+alert tcp $HOME_NET any -> $HOME_NET [22,445,3389] (msg:"LAB escaneo interno de puertos de administracion"; flow:stateless; flags:S,12; threshold:type both, track by_src, count 50, seconds 10; classtype:attempted-recon; sid:9000004; rev:1;)
