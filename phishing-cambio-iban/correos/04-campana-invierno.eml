@@ -1,0 +1,34 @@
+Return-Path: <rebotes+20418@envios.example.org>
+Received: from salida3.envios.example.org (salida3.envios.example.org [198.51.100.180])
+	by mx.example.com (Postfix) with ESMTPS id 4XpPf06vT2z5
+	for <marta@example.com>; Mon, 14 Dec 2026 11:03:08 +0100
+Authentication-Results: mx.example.com;
+	spf=pass smtp.mailfrom=envios.example.org;
+	dkim=pass header.d=example.net header.s=correo2026;
+	dmarc=pass (p=quarantine) header.from=example.net
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.net;
+ i=@example.net; q=dns/txt; s=correo2026; t=1797242588; h=from : to :
+ subject : date : message-id;
+ bh=loiOkA3nVkHa2AwMoWdL9zGeCUJR/Jy03MYG3CUYWbs=;
+ b=oCw19IhWF79RiEfq2XmnUTME/y6TcFT++OS25wFxBFUOWCDNzh61WS4eJaJM91nMXfMhQ
+ B0Y3LNO0lEh0TfzYXVRmY+FOWecFu7e7JI8XWq8cz6hS6iiZTKi54B67f3k+5F+z8oloslE
+ nRofIGEABeFahPdLvub1q8oyWuA4/qUlwL0nloLrs/T8Lcvx8NI/oHzOmplZ4kqRyc7BiMI
+ KTKFzjU8TGr3I4y6mCtfxStgziALLKrjV0J7IahaBqx8Nwn75RpPFgb2hUISpxIUad/aYWK
+ 9Q4VQ4d0HIzmmUSY+OdJZvRBMwovMrHx5fB/YdVjc48ASrjWHgnjX0HXZ2Ew==
+From: Recambios Ejemplo <novedades@example.net>
+To: marta@example.com
+Subject: =?utf-8?q?Campa=C3=B1a_de_invierno=3A_10_=25_en_bater=C3=ADas?=
+Date: Mon, 14 Dec 2026 11:03:03 +0100
+Message-ID: <camp-2026-12.20418@envios.example.org>
+List-Unsubscribe: <https://envios.example.org/baja?id=20418>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Campaña de invierno
+
+Del 15 de diciembre al 15 de enero, 10 % de descuento en baterías y
+escobillas. Las condiciones están en https://www.example.net/invierno
+
+Recibes este correo porque eres cliente de Recambios Ejemplo.
+Para darte de baja: https://envios.example.org/baja?id=20418

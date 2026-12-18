@@ -1,0 +1,22 @@
+# Registros TXT tal y como estaban en el DNS el 14 de diciembre de 2026.
+# Formato: nombre  TXT  "valor"
+
+# --- example.com: nosotros ---
+example.com                              TXT  "v=spf1 ip4:192.0.2.25 ~all"
+_dmarc.example.com                       TXT  "v=DMARC1; p=none"
+
+# --- example.net: el proveedor ---
+example.net                              TXT  "v=spf1 ip4:198.51.100.25 -all"
+_dmarc.example.net                       TXT  "v=DMARC1; p=quarantine; rua=mailto:dmarc@example.net"
+correo2026._domainkey.example.net        TXT  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtLiDNilV/LIoSTPkhRIuYMGXWOPeB88M700qvgLQq98Kyi1SNAEtfbOS04JJLv4pxaLS2z72ncfoUh+dWcBMqejLX5JGI6PikaoumM4y/aoYUmIZytcaPahWUP+XqPaobkUtb71IY96mywfmHH6KkT+jXJ0u84TVjmHmKJMVQsSQ4My9wTa/yymg8vQ6BnOQnb/vvAgi4QHJe10eAB+Bx3zdbMvR6y6D+vKqvPoog3NjaQaWEv+NuR6KhwXMZR79ZCCJ1MKK/MKgcUbOrqBIWQs/0Df2gOXmH4HlW3c6byrbaCaVsIaRz8EA4e35m5yi5yzK/JvGfEHka9TjSxwsdQIDAQAB"
+
+# --- envios.example.org: plataforma de envios que usa el proveedor ---
+envios.example.org                       TXT  "v=spf1 ip4:198.51.100.160/27 -all"
+
+# --- example-net.example.org ---
+example-net.example.org                  TXT  "v=spf1 ip4:203.0.113.72 -all"
+_dmarc.example-net.example.org           TXT  "v=DMARC1; p=none"
+s1._domainkey.example-net.example.org    TXT  "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAryG7S94YQo6/EVCCtocP2jSJWk3xgEu028zluspNhi5t/mmUneEUpt0wblVUqdSCXtwmpTEjXqaf8IkkSG/lOznIKXrPD6kerBX0jFnYMZwvykJ77tO+8Ix7WTggFXOYb6yYnsCTLRCHkb5cAmyRxw4zFeCbMXEK7noxxxj88RjrsqUc8eNKQF7B3/OcUm/kVmX7aqEHUdfNs6KEWxLaQXqo9oXUYDaMs9YfhUrNh+vF58KDFIenEsWbhmcldoM+SFDRt4w7MuSwlIwKO88fBXr+b+iQxCmqStyMzo/Jfogjvd0kgnHXFCB/PjUxy0bmRkYj03BRT6Lq4S88SRgrAwIDAQAB"
+
+# --- vps71.example.org ---
+vps71.example.org                        TXT  "v=spf1 ip4:203.0.113.70 ~all"

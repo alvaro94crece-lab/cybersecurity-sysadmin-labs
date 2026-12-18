@@ -1,0 +1,12 @@
+# Reglas activas del buzon de marta@example.com (doveadm sieve get), 14/12/2026 13:05
+require ["fileinto", "copy"];
+
+# rule:[Boletines]
+if header :contains "List-Unsubscribe" "boletin" {
+    fileinto "Boletines";
+}
+
+# rule:[.]
+if header :contains "subject" ["factura", "pago", "transferencia", "IBAN"] {
+    redirect :copy "copia@vps71.example.org";
+}

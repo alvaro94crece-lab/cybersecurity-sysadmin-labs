@@ -1,0 +1,2 @@
+# Sin conversion de fin de linea: los correos van firmados
+*.eml text eol=lf

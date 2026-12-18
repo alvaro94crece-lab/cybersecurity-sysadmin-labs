@@ -1,0 +1,41 @@
+Return-Path: <facturacion@example.net>
+Received: from mail.example.net (mail.example.net [198.51.100.25])
+	by mx.example.com (Postfix) with ESMTPS id 4XlT9t5nJxz7
+	for <marta@example.com>; Thu, 10 Dec 2026 10:15:41 +0100
+Authentication-Results: mx.example.com;
+	spf=pass smtp.mailfrom=example.net;
+	dkim=pass header.d=example.net header.s=correo2026;
+	dmarc=pass (p=quarantine) header.from=example.net
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=example.net;
+ i=@example.net; q=dns/txt; s=correo2026; t=1796894141; h=from : to :
+ subject : date : message-id;
+ bh=ehFxXfPwkAUp9LMQaR8l8nbsqswdTBJPKgvYRkS+Pkg=;
+ b=i3DOIalyBCdeKgO10ZiB5tL7uFIoa7FMGzOYujwaR1msxMd4zykANTquRbGfajEC6Q1/O
+ D8y5cyBg7DJfnmlwbbGbKrOH89iDzRnO3BugeCGVojr0FAcadeKU92d+uZ9bG8FsRPs2LWY
+ C4cvUav71yafiYGxYLKn9gmuzkFpQUbxoqaIsY4F1jYlQgKYOG3mTMj7UUK3oqNLJg9DYUO
+ gWlw0AU4xaNH6evA9SYM9JRNJLhQ+sqvOKQhjuZYoWLch7Y4Vp0POfjm40eChnOpZnU+mls
+ BB7WaF+Mc45ysa8wD93Dwlt9nVsJmfG6JiPjV0D2odufcQHqN2mIpPMwM82w==
+Received: from [10.8.0.14] (unknown [10.8.0.14])
+	by mail.example.net (Postfix) with ESMTPSA id 4XlT9s0cWbz4x;
+	Thu, 10 Dec 2026 10:15:39 +0100
+From: Carlos Ejemplo <facturacion@example.net>
+To: Marta <marta@example.com>
+Subject: Factura FA-2026-1187
+Date: Thu, 10 Dec 2026 10:15:38 +0100
+Message-ID: <F1187.20261210101538@example.net>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Buenos días, Marta:
+
+Te mando los datos de la factura FA-2026-1187, de los recambios del pedido
+de noviembre.
+
+  Importe: 4.860,00 EUR
+  Vencimiento: 18/12/2026
+  Forma de pago: transferencia a la cuenta de siempre
+
+Un saludo,
+Carlos Ejemplo
+Administración, Recambios Ejemplo

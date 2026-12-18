@@ -1,0 +1,54 @@
+Return-Path: <facturacion@example-net.example.org>
+Received: from mail.example-net.example.org (mail.example-net.example.org [203.0.113.72])
+	by mx.example.com (Postfix) with ESMTPS id 4XpM1y3kQDz8
+	for <marta@example.com>; Mon, 14 Dec 2026 09:12:26 +0100
+Authentication-Results: mx.example.com;
+	spf=pass smtp.mailfrom=example-net.example.org;
+	dkim=pass header.d=example-net.example.org header.s=s1;
+	dmarc=pass (p=none) header.from=example-net.example.org
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=example-net.example.org; i=@example-net.example.org; q=dns/txt;
+ s=s1; t=1797235946; h=from : to : subject : date : message-id;
+ bh=DMOKMPv2lXcak7Buihb2Oi7H9hb7Lwgh2c8KD0pa/z4=;
+ b=lSgO6aBlp1IJ78V+A/tKHW34OV22RSE8Zug1UJ3o5ZUnoVbylk5CXrzVwfIuYhMeD72c/
+ 10uklwi5XTXev1Is4qbPgko0D/U6ndH31f7unIYPOf+7rt4jzhXnYfRcmrtmGNJ6A44wwLl
+ qzFCafIKe/IQoJq3Ar7slc6VnUCa9zeEyazZIGeBS4Rd3unjVRiocQbu3ViasT4u0xJXBhC
+ G8U/C6a7a2kQz4qFcX8DRt821VV01iu+8Q7WZu95wqlTmP+sDoytONWqB1W3aegMfR0kSbs
+ PmSyT5zky3mhbtmKkT3nfAvl0yOuPf4Ni714Wv4KwtjNft2g7iDyf4L729Yg==
+Received: from [192.0.2.201] (unknown [192.0.2.201])
+	by mail.example-net.example.org (Postfix) with ESMTPSA id 4XpM1v7RfHz2k;
+	Mon, 14 Dec 2026 09:12:23 +0100
+From: Carlos Ejemplo <facturacion@example-net.example.org>
+Reply-To: Carlos Ejemplo <facturacion@example-net.example.org>
+To: Marta <marta@example.com>
+Subject: Re: Factura FA-2026-1187
+Date: Mon, 14 Dec 2026 09:12:22 +0100
+Message-ID: <b81f0c2e@example-net.example.org>
+In-Reply-To: <F1187.20261210101538@example.net>
+References: <F1187.20261210101538@example.net>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+Hola, Marta:
+
+Una cosa sobre la factura FA-2026-1187 que vence el viernes. Hemos cambiado
+de banco y la cuenta de siempre ya no está operativa. El pago tiene que ir a:
+
+  IBAN: ES00 0000 0000 0000 0000 0000
+  Titular: Recambios Ejemplo
+
+Estoy de viaje y sin teléfono hasta el lunes, así que si tienes cualquier
+duda contéstame por aquí. ¿Me confirmas cuando esté hecha la transferencia?
+
+Un saludo,
+Carlos Ejemplo
+Administración, Recambios Ejemplo
+
+El 10/12/2026 a las 10:15, Carlos Ejemplo escribió:
+> Te mando los datos de la factura FA-2026-1187, de los recambios del pedido
+> de noviembre.
+>
+>   Importe: 4.860,00 EUR
+>   Vencimiento: 18/12/2026
+>   Forma de pago: transferencia a la cuenta de siempre

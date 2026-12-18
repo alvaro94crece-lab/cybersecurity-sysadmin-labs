@@ -1,0 +1,26 @@
+Return-Path: <rebote@vps71.example.org>
+Received: from correo.example.com (vps71.example.org [203.0.113.71])
+	by mx.example.com (Postfix) with ESMTP id 4XkQ2t1Zn3z9
+	for <marta@example.com>; Wed, 09 Dec 2026 08:52:14 +0100
+Authentication-Results: mx.example.com;
+	spf=softfail smtp.mailfrom=vps71.example.org;
+	dkim=none;
+	dmarc=fail (p=none) header.from=example.com
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=example.com;
+	dkim=pass header.d=example.com; dmarc=pass header.from=example.com
+From: Soporte =?utf-8?q?Inform=C3=A1tica?= <soporte@example.com>
+To: marta@example.com
+Subject: =?utf-8?b?U3UgY29udHJhc2XDsWEgY2FkdWNhIGhveQ==?=
+Date: Wed, 09 Dec 2026 08:52:11 +0100
+Message-ID: <20261209075211.7A1C@vps71.example.org>
+X-Mailer: PHPMailer 6.9.1
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHk+CjxwPkhvbGE6PC9wPgo8cD5MYSBjb250cmFzZcOxYSBkZSBzdSBidXrDs24g
+Y2FkdWNhIGhveS4gU2kgbm8gbGEgcmVudWV2YSBhbnRlcyBkZSBsYXMgMTQ6MDAgZGVqYXLDoSBk
+ZSByZWNpYmlyIGNvcnJlby48L3A+CjxwPjxhIGhyZWY9Imh0dHA6Ly9hY2Nlc28tY29ycmVvLnZw
+czcxLmV4YW1wbGUub3JnL2xvZ2luP3U9bWFydGEiPmh0dHBzOi8vY29ycmVvLmV4YW1wbGUuY29t
+L3Jlbm92YXI8L2E+PC9wPgo8cD5EZXBhcnRhbWVudG8gZGUgSW5mb3Jtw6F0aWNhPC9wPgo8L2Jv
+ZHk+PC9odG1sPgo=

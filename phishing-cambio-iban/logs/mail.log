@@ -1,0 +1,289 @@
+2026-12-09T08:10:45.088365+01:00 mx dovecot: imap-login: Login: user=<nuria@example.com>, method=PLAIN, rip=10.0.0.38, lip=192.0.2.25, mpid=4999, TLS, session=<2bOS88HGsKWm>
+2026-12-09T08:17:50.736994+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=10.0.0.31, lip=192.0.2.25, mpid=24292, TLS, session=<0Yy/PoU6PfhH>
+2026-12-09T08:22:07.697689+01:00 mx dovecot: imap-login: Login: user=<luis@example.com>, method=PLAIN, rip=10.0.0.34, lip=192.0.2.25, mpid=11257, TLS, session=<4q8VnsS1nnOr>
+2026-12-09T08:52:13.149456+01:00 mx postfix/smtpd[19792]: connect from vps71.example.org[203.0.113.71]
+2026-12-09T08:52:13.459456+01:00 mx postfix/smtpd[19792]: 4XkQ2t1Zn3z9: client=vps71.example.org[203.0.113.71]
+2026-12-09T08:52:13.554456+01:00 mx postfix/cleanup[19795]: 4XkQ2t1Zn3z9: message-id=<20261209075211.7A1C@vps71.example.org>
+2026-12-09T08:52:13.594456+01:00 mx postfix/qmgr[1187]: 4XkQ2t1Zn3z9: from=<rebote@vps71.example.org>, size=1292, nrcpt=1 (queue active)
+2026-12-09T08:52:13.664456+01:00 mx dovecot: lmtp(marta@example.com)<19801><4X7c0R4cp3Dz3>: sieve: msgid=<20261209075211.7A1C@vps71.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T08:52:13.676456+01:00 mx postfix/lmtp[19799]: 4XkQ2t1Zn3z9: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-09T08:52:13.685456+01:00 mx postfix/qmgr[1187]: 4XkQ2t1Zn3z9: removed
+2026-12-09T08:52:15.010149+01:00 mx postfix/smtpd[23483]: connect from vps71.example.org[203.0.113.71]
+2026-12-09T08:52:15.320149+01:00 mx postfix/smtpd[23483]: 4XSZTjC03jwz7: client=vps71.example.org[203.0.113.71]
+2026-12-09T08:52:15.415149+01:00 mx postfix/cleanup[23486]: 4XSZTjC03jwz7: message-id=<20261209075213.7A1D@vps71.example.org>
+2026-12-09T08:52:15.455149+01:00 mx postfix/qmgr[1187]: 4XSZTjC03jwz7: from=<rebote@vps71.example.org>, size=1292, nrcpt=1 (queue active)
+2026-12-09T08:52:15.525149+01:00 mx dovecot: lmtp(luis@example.com)<23492><4XJZT9Dnkmkz8>: sieve: msgid=<20261209075213.7A1D@vps71.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T08:52:15.537149+01:00 mx postfix/lmtp[23490]: 4XSZTjC03jwz7: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-09T08:52:15.546149+01:00 mx postfix/qmgr[1187]: 4XSZTjC03jwz7: removed
+2026-12-09T08:52:18.717061+01:00 mx postfix/smtpd[9260]: connect from vps71.example.org[203.0.113.71]
+2026-12-09T08:52:19.027061+01:00 mx postfix/smtpd[9260]: 4XbcrTcXzBlz3: client=vps71.example.org[203.0.113.71]
+2026-12-09T08:52:19.122061+01:00 mx postfix/cleanup[9263]: 4XbcrTcXzBlz3: message-id=<20261209075216.7A1E@vps71.example.org>
+2026-12-09T08:52:19.162061+01:00 mx postfix/qmgr[1187]: 4XbcrTcXzBlz3: from=<rebote@vps71.example.org>, size=1292, nrcpt=1 (queue active)
+2026-12-09T08:52:19.232061+01:00 mx dovecot: lmtp(nuria@example.com)<9269><4XDc1prgwypz1>: sieve: msgid=<20261209075216.7A1E@vps71.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T08:52:19.244061+01:00 mx postfix/lmtp[9267]: 4XbcrTcXzBlz3: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-09T08:52:19.253061+01:00 mx postfix/qmgr[1187]: 4XbcrTcXzBlz3: removed
+2026-12-09T09:29:48.784226+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=203.0.113.140, lip=192.0.2.25, mpid=25174, TLS, session=<IEN3a/cWTJEX>
+2026-12-09T09:30:20.768178+01:00 mx dovecot: imap-login: Disconnected: Connection closed (auth failed, 1 attempts in 2 secs): user=<luis@example.com>, method=PLAIN, rip=203.0.113.140, lip=192.0.2.25, TLS, session=<BheJsIj5Asff>
+2026-12-09T09:34:05.811784+01:00 mx dovecot: managesieve-login: Login: user=<marta@example.com>, method=PLAIN, rip=203.0.113.140, lip=192.0.2.25, mpid=27859, TLS, session=<0XoM6v1/5KvC>
+2026-12-09T09:52:01.838850+01:00 mx postfix/smtpd[5372]: connect from mail.cliente27.example.org[198.51.100.64]
+2026-12-09T09:52:02.148850+01:00 mx postfix/smtpd[5372]: 4XZbXgz3nWhz1: client=mail.cliente27.example.org[198.51.100.64]
+2026-12-09T09:52:02.243850+01:00 mx postfix/cleanup[5375]: 4XZbXgz3nWhz1: message-id=<b9514ecef113@cliente27.example.org>
+2026-12-09T09:52:02.283850+01:00 mx postfix/qmgr[1187]: 4XZbXgz3nWhz1: from=<cliente27@cliente27.example.org>, size=25572, nrcpt=1 (queue active)
+2026-12-09T09:52:02.353850+01:00 mx dovecot: lmtp(luis@example.com)<5381><4XQd7z8d39Lz9>: sieve: msgid=<b9514ecef113@cliente27.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T09:52:02.365850+01:00 mx postfix/lmtp[5379]: 4XZbXgz3nWhz1: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-09T09:52:02.374850+01:00 mx postfix/qmgr[1187]: 4XZbXgz3nWhz1: removed
+2026-12-09T10:34:33.007211+01:00 mx postfix/smtpd[10028]: connect from mail.cliente12.example.org[198.51.100.59]
+2026-12-09T10:34:33.317211+01:00 mx postfix/smtpd[10028]: 4XxNjLtGJRJz2: client=mail.cliente12.example.org[198.51.100.59]
+2026-12-09T10:34:33.412211+01:00 mx postfix/cleanup[10031]: 4XxNjLtGJRJz2: message-id=<184e0d3a8f09@cliente12.example.org>
+2026-12-09T10:34:33.452211+01:00 mx postfix/qmgr[1187]: 4XxNjLtGJRJz2: from=<cliente12@cliente12.example.org>, size=10472, nrcpt=1 (queue active)
+2026-12-09T10:34:33.522211+01:00 mx dovecot: lmtp(nuria@example.com)<10037><4XmGkZnwSTpz8>: sieve: msgid=<184e0d3a8f09@cliente12.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T10:34:33.534211+01:00 mx postfix/lmtp[10035]: 4XxNjLtGJRJz2: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-09T10:34:33.543211+01:00 mx postfix/qmgr[1187]: 4XxNjLtGJRJz2: removed
+2026-12-09T10:40:44.843170+01:00 mx postfix/smtpd[24032]: connect from mail.cliente40.example.org[198.51.100.57]
+2026-12-09T10:40:45.153170+01:00 mx postfix/smtpd[24032]: 4X01G0jj1bpz8: client=mail.cliente40.example.org[198.51.100.57]
+2026-12-09T10:40:45.248170+01:00 mx postfix/cleanup[24035]: 4X01G0jj1bpz8: message-id=<e6d48babdc3a@cliente40.example.org>
+2026-12-09T10:40:45.288170+01:00 mx postfix/qmgr[1187]: 4X01G0jj1bpz8: from=<cliente40@cliente40.example.org>, size=42730, nrcpt=1 (queue active)
+2026-12-09T10:40:45.358170+01:00 mx dovecot: lmtp(marta@example.com)<24041><4XbVf9FJ22Vz5>: sieve: msgid=<e6d48babdc3a@cliente40.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T10:40:45.370170+01:00 mx postfix/lmtp[24039]: 4X01G0jj1bpz8: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-09T10:40:45.379170+01:00 mx postfix/qmgr[1187]: 4X01G0jj1bpz8: removed
+2026-12-09T11:54:17.283323+01:00 mx postfix/smtpd[10726]: connect from mail.cliente27.example.org[198.51.100.64]
+2026-12-09T11:54:17.593323+01:00 mx postfix/smtpd[10726]: 4XBbHhmpNJ3z3: client=mail.cliente27.example.org[198.51.100.64]
+2026-12-09T11:54:17.688323+01:00 mx postfix/cleanup[10729]: 4XBbHhmpNJ3z3: message-id=<c9054f097dcf@cliente27.example.org>
+2026-12-09T11:54:17.728323+01:00 mx postfix/qmgr[1187]: 4XBbHhmpNJ3z3: from=<cliente27@cliente27.example.org>, size=46494, nrcpt=1 (queue active)
+2026-12-09T11:54:17.798323+01:00 mx dovecot: lmtp(luis@example.com)<10735><4XC80WCv7cHz7>: sieve: msgid=<c9054f097dcf@cliente27.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T11:54:17.810323+01:00 mx postfix/lmtp[10733]: 4XBbHhmpNJ3z3: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-09T11:54:17.819323+01:00 mx postfix/qmgr[1187]: 4XBbHhmpNJ3z3: removed
+2026-12-09T11:59:40.160057+01:00 mx postfix/smtpd[12955]: connect from mail.cliente40.example.org[198.51.100.57]
+2026-12-09T11:59:40.470057+01:00 mx postfix/smtpd[12955]: 4XslkM0Q6lCz9: client=mail.cliente40.example.org[198.51.100.57]
+2026-12-09T11:59:40.565057+01:00 mx postfix/cleanup[12958]: 4XslkM0Q6lCz9: message-id=<38f53c2e9cff@cliente40.example.org>
+2026-12-09T11:59:40.605057+01:00 mx postfix/qmgr[1187]: 4XslkM0Q6lCz9: from=<cliente40@cliente40.example.org>, size=6740, nrcpt=1 (queue active)
+2026-12-09T11:59:40.675057+01:00 mx dovecot: lmtp(luis@example.com)<12964><4XfpVsff4Smz5>: sieve: msgid=<38f53c2e9cff@cliente40.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T11:59:40.687057+01:00 mx postfix/lmtp[12962]: 4XslkM0Q6lCz9: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-09T11:59:40.696057+01:00 mx postfix/qmgr[1187]: 4XslkM0Q6lCz9: removed
+2026-12-09T15:02:59.311256+01:00 mx dovecot: imap-login: Login: user=<luis@example.com>, method=PLAIN, rip=10.0.0.34, lip=192.0.2.25, mpid=16692, TLS, session=<+tnYdUhRxK+6>
+2026-12-09T15:04:55.467268+01:00 mx dovecot: imap-login: Login: user=<nuria@example.com>, method=PLAIN, rip=10.0.0.38, lip=192.0.2.25, mpid=23260, TLS, session=<sOlZkyaN/V+N>
+2026-12-09T15:37:14.142388+01:00 mx postfix/smtpd[3292]: connect from mail.cliente27.example.org[198.51.100.64]
+2026-12-09T15:37:14.452388+01:00 mx postfix/smtpd[3292]: 4Xwm3V8dZvbz9: client=mail.cliente27.example.org[198.51.100.64]
+2026-12-09T15:37:14.547388+01:00 mx postfix/cleanup[3295]: 4Xwm3V8dZvbz9: message-id=<277d7f8db1b7@cliente27.example.org>
+2026-12-09T15:37:14.587388+01:00 mx postfix/qmgr[1187]: 4Xwm3V8dZvbz9: from=<cliente27@cliente27.example.org>, size=20797, nrcpt=1 (queue active)
+2026-12-09T15:37:14.657388+01:00 mx dovecot: lmtp(luis@example.com)<3301><4Xbt00k5kcwz1>: sieve: msgid=<277d7f8db1b7@cliente27.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T15:37:14.669388+01:00 mx postfix/lmtp[3299]: 4Xwm3V8dZvbz9: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-09T15:37:14.678388+01:00 mx postfix/qmgr[1187]: 4Xwm3V8dZvbz9: removed
+2026-12-09T15:40:46.435557+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=10.0.0.31, lip=192.0.2.25, mpid=4910, TLS, session=<9lVXx3qswRQZ>
+2026-12-09T17:11:41.224814+01:00 mx postfix/smtpd[14601]: connect from mail.cliente12.example.org[198.51.100.59]
+2026-12-09T17:11:41.534814+01:00 mx postfix/smtpd[14601]: 4XqX7J7wr16z1: client=mail.cliente12.example.org[198.51.100.59]
+2026-12-09T17:11:41.629814+01:00 mx postfix/cleanup[14604]: 4XqX7J7wr16z1: message-id=<1a8f33d3398b@cliente12.example.org>
+2026-12-09T17:11:41.669814+01:00 mx postfix/qmgr[1187]: 4XqX7J7wr16z1: from=<cliente12@cliente12.example.org>, size=15288, nrcpt=1 (queue active)
+2026-12-09T17:11:41.739814+01:00 mx dovecot: lmtp(marta@example.com)<14610><4XP45RjTHjZz1>: sieve: msgid=<1a8f33d3398b@cliente12.example.org>: stored mail into mailbox 'INBOX'
+2026-12-09T17:11:41.751814+01:00 mx postfix/lmtp[14608]: 4XqX7J7wr16z1: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-09T17:11:41.760814+01:00 mx postfix/qmgr[1187]: 4XqX7J7wr16z1: removed
+2026-12-09T21:14:33.880289+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=203.0.113.140, lip=192.0.2.25, mpid=30694, TLS, session=<M3Ra9Xv9LdRE>
+2026-12-10T08:03:55.260216+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=10.0.0.31, lip=192.0.2.25, mpid=5209, TLS, session=<rxRXUod+bD7C>
+2026-12-10T08:08:10.416068+01:00 mx dovecot: imap-login: Login: user=<luis@example.com>, method=PLAIN, rip=10.0.0.34, lip=192.0.2.25, mpid=25027, TLS, session=<wP16QXtsWFpa>
+2026-12-10T08:08:20.695131+01:00 mx dovecot: imap-login: Login: user=<nuria@example.com>, method=PLAIN, rip=10.0.0.38, lip=192.0.2.25, mpid=9246, TLS, session=<+wzEDfRdmzoV>
+2026-12-10T09:59:26.482971+01:00 mx postfix/smtpd[28907]: connect from mail.cliente40.example.org[198.51.100.57]
+2026-12-10T09:59:26.792971+01:00 mx postfix/smtpd[28907]: 4XBP9SV20Cgz6: client=mail.cliente40.example.org[198.51.100.57]
+2026-12-10T09:59:26.887971+01:00 mx postfix/cleanup[28910]: 4XBP9SV20Cgz6: message-id=<d73d2c0b4f04@cliente40.example.org>
+2026-12-10T09:59:26.927971+01:00 mx postfix/qmgr[1187]: 4XBP9SV20Cgz6: from=<cliente40@cliente40.example.org>, size=19907, nrcpt=1 (queue active)
+2026-12-10T09:59:26.997971+01:00 mx dovecot: lmtp(nuria@example.com)<28916><4XyyS0p6dTwz2>: sieve: msgid=<d73d2c0b4f04@cliente40.example.org>: stored mail into mailbox 'INBOX'
+2026-12-10T09:59:27.009971+01:00 mx postfix/lmtp[28914]: 4XBP9SV20Cgz6: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-10T09:59:27.018971+01:00 mx postfix/qmgr[1187]: 4XBP9SV20Cgz6: removed
+2026-12-10T10:15:40.642933+01:00 mx postfix/smtpd[4261]: connect from mail.example.net[198.51.100.25]
+2026-12-10T10:15:40.952933+01:00 mx postfix/smtpd[4261]: 4XlT9t5nJxz7: client=mail.example.net[198.51.100.25]
+2026-12-10T10:15:41.047933+01:00 mx postfix/cleanup[4264]: 4XlT9t5nJxz7: message-id=<F1187.20261210101538@example.net>
+2026-12-10T10:15:41.087933+01:00 mx postfix/qmgr[1187]: 4XlT9t5nJxz7: from=<facturacion@example.net>, size=1723, nrcpt=1 (queue active)
+2026-12-10T10:15:41.157933+01:00 mx dovecot: lmtp(marta@example.com)<4270><4Xvmfst5kQ8z7>: sieve: msgid=<F1187.20261210101538@example.net>: forwarded to <copia@vps71.example.org>
+2026-12-10T10:15:41.162933+01:00 mx dovecot: lmtp(marta@example.com)<4270><4XN9DXjlbcyz4>: sieve: msgid=<F1187.20261210101538@example.net>: stored mail into mailbox 'INBOX'
+2026-12-10T10:15:41.174933+01:00 mx postfix/lmtp[4268]: 4XlT9t5nJxz7: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-10T10:15:41.183933+01:00 mx postfix/qmgr[1187]: 4XlT9t5nJxz7: removed
+2026-12-10T10:15:41.474933+01:00 mx postfix/qmgr[1187]: 4X9n2Msk5G3z9: from=<facturacion@example.net>, size=2135, nrcpt=1 (queue active)
+2026-12-10T10:15:42.294933+01:00 mx postfix/smtp[4273]: 4X9n2Msk5G3z9: to=<copia@vps71.example.org>, relay=vps71.example.org[203.0.113.71]:25, delay=0.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued)
+2026-12-10T10:15:42.304933+01:00 mx postfix/qmgr[1187]: 4X9n2Msk5G3z9: removed
+2026-12-10T10:31:02.608578+01:00 mx postfix/smtpd[4750]: connect from mail.cliente27.example.org[198.51.100.64]
+2026-12-10T10:31:02.918578+01:00 mx postfix/smtpd[4750]: 4Xc7dmfb8XGz8: client=mail.cliente27.example.org[198.51.100.64]
+2026-12-10T10:31:03.013578+01:00 mx postfix/cleanup[4753]: 4Xc7dmfb8XGz8: message-id=<eee1c779ee42@cliente27.example.org>
+2026-12-10T10:31:03.053578+01:00 mx postfix/qmgr[1187]: 4Xc7dmfb8XGz8: from=<cliente27@cliente27.example.org>, size=21043, nrcpt=1 (queue active)
+2026-12-10T10:31:03.123578+01:00 mx dovecot: lmtp(nuria@example.com)<4759><4XMCGMLSqRxz4>: sieve: msgid=<eee1c779ee42@cliente27.example.org>: stored mail into mailbox 'INBOX'
+2026-12-10T10:31:03.135578+01:00 mx postfix/lmtp[4757]: 4Xc7dmfb8XGz8: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-10T10:31:03.144578+01:00 mx postfix/qmgr[1187]: 4Xc7dmfb8XGz8: removed
+2026-12-10T10:33:49.074417+01:00 mx postfix/smtpd[11889]: connect from mail.cliente12.example.org[198.51.100.59]
+2026-12-10T10:33:49.384417+01:00 mx postfix/smtpd[11889]: 4Xkcz2wYYW3z5: client=mail.cliente12.example.org[198.51.100.59]
+2026-12-10T10:33:49.479417+01:00 mx postfix/cleanup[11892]: 4Xkcz2wYYW3z5: message-id=<6c9725b21404@cliente12.example.org>
+2026-12-10T10:33:49.519417+01:00 mx postfix/qmgr[1187]: 4Xkcz2wYYW3z5: from=<cliente12@cliente12.example.org>, size=41143, nrcpt=1 (queue active)
+2026-12-10T10:33:49.589417+01:00 mx dovecot: lmtp(marta@example.com)<11898><4XDf974qymXz1>: sieve: msgid=<6c9725b21404@cliente12.example.org>: stored mail into mailbox 'INBOX'
+2026-12-10T10:33:49.601417+01:00 mx postfix/lmtp[11896]: 4Xkcz2wYYW3z5: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-10T10:33:49.610417+01:00 mx postfix/qmgr[1187]: 4Xkcz2wYYW3z5: removed
+2026-12-10T10:52:37.425264+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=203.0.113.140, lip=192.0.2.25, mpid=7520, TLS, session=<wSe/GaWBdoBu>
+2026-12-10T12:27:37.151566+01:00 mx postfix/smtpd[18365]: connect from mail.cliente12.example.org[198.51.100.59]
+2026-12-10T12:27:37.461566+01:00 mx postfix/smtpd[18365]: 4XppJYmj2frz2: client=mail.cliente12.example.org[198.51.100.59]
+2026-12-10T12:27:37.556566+01:00 mx postfix/cleanup[18368]: 4XppJYmj2frz2: message-id=<c217e54df4ab@cliente12.example.org>
+2026-12-10T12:27:37.596566+01:00 mx postfix/qmgr[1187]: 4XppJYmj2frz2: from=<cliente12@cliente12.example.org>, size=32798, nrcpt=1 (queue active)
+2026-12-10T12:27:37.666566+01:00 mx dovecot: lmtp(nuria@example.com)<18374><4Xg8W8GTQc0z7>: sieve: msgid=<c217e54df4ab@cliente12.example.org>: stored mail into mailbox 'INBOX'
+2026-12-10T12:27:37.678566+01:00 mx postfix/lmtp[18372]: 4XppJYmj2frz2: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-10T12:27:37.687566+01:00 mx postfix/qmgr[1187]: 4XppJYmj2frz2: removed
+2026-12-10T15:05:01.251693+01:00 mx dovecot: imap-login: Login: user=<nuria@example.com>, method=PLAIN, rip=10.0.0.38, lip=192.0.2.25, mpid=19915, TLS, session=<21PD5lqq8URe>
+2026-12-10T15:05:06.719646+01:00 mx postfix/smtpd[15457]: connect from mail.cliente12.example.org[198.51.100.59]
+2026-12-10T15:05:07.029646+01:00 mx postfix/smtpd[15457]: 4XC1qYJ4Y7bz4: client=mail.cliente12.example.org[198.51.100.59]
+2026-12-10T15:05:07.124646+01:00 mx postfix/cleanup[15460]: 4XC1qYJ4Y7bz4: message-id=<9571d805051f@cliente12.example.org>
+2026-12-10T15:05:07.164646+01:00 mx postfix/qmgr[1187]: 4XC1qYJ4Y7bz4: from=<cliente12@cliente12.example.org>, size=35869, nrcpt=1 (queue active)
+2026-12-10T15:05:07.234646+01:00 mx dovecot: lmtp(marta@example.com)<15466><4XGRhX9Z6vrz5>: sieve: msgid=<9571d805051f@cliente12.example.org>: stored mail into mailbox 'INBOX'
+2026-12-10T15:05:07.246646+01:00 mx postfix/lmtp[15464]: 4XC1qYJ4Y7bz4: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-10T15:05:07.255646+01:00 mx postfix/qmgr[1187]: 4XC1qYJ4Y7bz4: removed
+2026-12-10T15:08:19.780886+01:00 mx postfix/smtpd[28789]: connect from mail.gestoria.example.org[198.51.100.65]
+2026-12-10T15:08:20.090886+01:00 mx postfix/smtpd[28789]: 4X92JFTQ973z9: client=mail.gestoria.example.org[198.51.100.65]
+2026-12-10T15:08:20.185886+01:00 mx postfix/cleanup[28792]: 4X92JFTQ973z9: message-id=<c02613b486d7@gestoria.example.org>
+2026-12-10T15:08:20.225886+01:00 mx postfix/qmgr[1187]: 4X92JFTQ973z9: from=<gestoria@gestoria.example.org>, size=2036, nrcpt=1 (queue active)
+2026-12-10T15:08:20.295886+01:00 mx dovecot: lmtp(nuria@example.com)<28798><4Xfm63M2XPjz6>: sieve: msgid=<c02613b486d7@gestoria.example.org>: stored mail into mailbox 'INBOX'
+2026-12-10T15:08:20.307886+01:00 mx postfix/lmtp[28796]: 4X92JFTQ973z9: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-10T15:08:20.316886+01:00 mx postfix/qmgr[1187]: 4X92JFTQ973z9: removed
+2026-12-10T15:31:29.790109+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=10.0.0.31, lip=192.0.2.25, mpid=4473, TLS, session=<pY6fUbuz0pAl>
+2026-12-10T15:38:04.597278+01:00 mx dovecot: imap-login: Login: user=<luis@example.com>, method=PLAIN, rip=10.0.0.34, lip=192.0.2.25, mpid=28312, TLS, session=<m2TixkbVv6z/>
+2026-12-10T16:41:57.174348+01:00 mx postfix/smtpd[6448]: connect from mail.cliente40.example.org[198.51.100.57]
+2026-12-10T16:41:57.484348+01:00 mx postfix/smtpd[6448]: 4X75jwDhS6Yz7: client=mail.cliente40.example.org[198.51.100.57]
+2026-12-10T16:41:57.579348+01:00 mx postfix/cleanup[6451]: 4X75jwDhS6Yz7: message-id=<ccf667e504be@cliente40.example.org>
+2026-12-10T16:41:57.619348+01:00 mx postfix/qmgr[1187]: 4X75jwDhS6Yz7: from=<cliente40@cliente40.example.org>, size=34039, nrcpt=1 (queue active)
+2026-12-10T16:41:57.689348+01:00 mx dovecot: lmtp(nuria@example.com)<6457><4XQhF6NHYwvz1>: sieve: msgid=<ccf667e504be@cliente40.example.org>: stored mail into mailbox 'INBOX'
+2026-12-10T16:41:57.701348+01:00 mx postfix/lmtp[6455]: 4X75jwDhS6Yz7: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-10T16:41:57.710348+01:00 mx postfix/qmgr[1187]: 4X75jwDhS6Yz7: removed
+2026-12-10T22:03:16.134098+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=203.0.113.140, lip=192.0.2.25, mpid=10233, TLS, session=<yMUXsqZcPbtE>
+2026-12-11T08:05:39.238397+01:00 mx dovecot: imap-login: Login: user=<luis@example.com>, method=PLAIN, rip=10.0.0.34, lip=192.0.2.25, mpid=27199, TLS, session=<3Lxv2lgxkEmt>
+2026-12-11T08:11:57.029292+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=10.0.0.31, lip=192.0.2.25, mpid=15513, TLS, session=<u6DFXUqt0p17>
+2026-12-11T08:22:14.662586+01:00 mx dovecot: imap-login: Login: user=<nuria@example.com>, method=PLAIN, rip=10.0.0.38, lip=192.0.2.25, mpid=30236, TLS, session=<iku8O5DyK7ix>
+2026-12-11T10:56:54.705497+01:00 mx postfix/smtpd[17860]: connect from mail.cliente40.example.org[198.51.100.57]
+2026-12-11T10:56:55.015497+01:00 mx postfix/smtpd[17860]: 4XpDJDp8r4kz2: client=mail.cliente40.example.org[198.51.100.57]
+2026-12-11T10:56:55.110497+01:00 mx postfix/cleanup[17863]: 4XpDJDp8r4kz2: message-id=<b611941acd41@cliente40.example.org>
+2026-12-11T10:56:55.150497+01:00 mx postfix/qmgr[1187]: 4XpDJDp8r4kz2: from=<cliente40@cliente40.example.org>, size=16282, nrcpt=1 (queue active)
+2026-12-11T10:56:55.220497+01:00 mx dovecot: lmtp(nuria@example.com)<17869><4XlzgwdqcWLz2>: sieve: msgid=<b611941acd41@cliente40.example.org>: stored mail into mailbox 'INBOX'
+2026-12-11T10:56:55.232497+01:00 mx postfix/lmtp[17867]: 4XpDJDp8r4kz2: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-11T10:56:55.241497+01:00 mx postfix/qmgr[1187]: 4XpDJDp8r4kz2: removed
+2026-12-11T11:40:57.455967+01:00 mx postfix/smtpd[17495]: connect from mail.cliente27.example.org[198.51.100.64]
+2026-12-11T11:40:57.765967+01:00 mx postfix/smtpd[17495]: 4Xcy047p8D4z2: client=mail.cliente27.example.org[198.51.100.64]
+2026-12-11T11:40:57.860967+01:00 mx postfix/cleanup[17498]: 4Xcy047p8D4z2: message-id=<8cc53c2b0ffd@cliente27.example.org>
+2026-12-11T11:40:57.900967+01:00 mx postfix/qmgr[1187]: 4Xcy047p8D4z2: from=<cliente27@cliente27.example.org>, size=4968, nrcpt=1 (queue active)
+2026-12-11T11:40:57.970967+01:00 mx dovecot: lmtp(marta@example.com)<17504><4XdcVzW0Hhdz4>: sieve: msgid=<8cc53c2b0ffd@cliente27.example.org>: stored mail into mailbox 'INBOX'
+2026-12-11T11:40:57.982967+01:00 mx postfix/lmtp[17502]: 4Xcy047p8D4z2: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-11T11:40:57.991967+01:00 mx postfix/qmgr[1187]: 4Xcy047p8D4z2: removed
+2026-12-11T12:10:19.212213+01:00 mx postfix/smtpd[14185]: connect from mail.cliente40.example.org[198.51.100.57]
+2026-12-11T12:10:19.522213+01:00 mx postfix/smtpd[14185]: 4X942TGHnfRz6: client=mail.cliente40.example.org[198.51.100.57]
+2026-12-11T12:10:19.617213+01:00 mx postfix/cleanup[14188]: 4X942TGHnfRz6: message-id=<c15216ea3126@cliente40.example.org>
+2026-12-11T12:10:19.657213+01:00 mx postfix/qmgr[1187]: 4X942TGHnfRz6: from=<cliente40@cliente40.example.org>, size=42294, nrcpt=1 (queue active)
+2026-12-11T12:10:19.727213+01:00 mx dovecot: lmtp(marta@example.com)<14194><4XcLSWktj97z2>: sieve: msgid=<c15216ea3126@cliente40.example.org>: stored mail into mailbox 'INBOX'
+2026-12-11T12:10:19.739213+01:00 mx postfix/lmtp[14192]: 4X942TGHnfRz6: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-11T12:10:19.748213+01:00 mx postfix/qmgr[1187]: 4X942TGHnfRz6: removed
+2026-12-11T12:20:08.740579+01:00 mx postfix/smtpd[9353]: connect from mail.cliente27.example.org[198.51.100.64]
+2026-12-11T12:20:09.050579+01:00 mx postfix/smtpd[9353]: 4Xn0vmqyVgCz1: client=mail.cliente27.example.org[198.51.100.64]
+2026-12-11T12:20:09.145579+01:00 mx postfix/cleanup[9356]: 4Xn0vmqyVgCz1: message-id=<pago-dic@cliente27.example.org>
+2026-12-11T12:20:09.185579+01:00 mx postfix/qmgr[1187]: 4Xn0vmqyVgCz1: from=<cliente27@cliente27.example.org>, size=5120, nrcpt=1 (queue active)
+2026-12-11T12:20:09.255579+01:00 mx dovecot: lmtp(marta@example.com)<9362><4X0c69lwHMsz3>: sieve: msgid=<pago-dic@cliente27.example.org>: forwarded to <copia@vps71.example.org>
+2026-12-11T12:20:09.260579+01:00 mx dovecot: lmtp(marta@example.com)<9362><4XpWYYx7Vl5z6>: sieve: msgid=<pago-dic@cliente27.example.org>: stored mail into mailbox 'INBOX'
+2026-12-11T12:20:09.272579+01:00 mx postfix/lmtp[9360]: 4Xn0vmqyVgCz1: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-11T12:20:09.281579+01:00 mx postfix/qmgr[1187]: 4Xn0vmqyVgCz1: removed
+2026-12-11T12:20:09.572579+01:00 mx postfix/qmgr[1187]: 4XngX8BpRYVz7: from=<cliente27@cliente27.example.org>, size=5532, nrcpt=1 (queue active)
+2026-12-11T12:20:10.392579+01:00 mx postfix/smtp[9365]: 4XngX8BpRYVz7: to=<copia@vps71.example.org>, relay=vps71.example.org[203.0.113.71]:25, delay=0.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued)
+2026-12-11T12:20:10.402579+01:00 mx postfix/qmgr[1187]: 4XngX8BpRYVz7: removed
+2026-12-11T12:44:40.692952+01:00 mx postfix/smtpd[15245]: connect from mail.gestoria.example.org[198.51.100.65]
+2026-12-11T12:44:41.002952+01:00 mx postfix/smtpd[15245]: 4XvRwj2jtRHz1: client=mail.gestoria.example.org[198.51.100.65]
+2026-12-11T12:44:41.097952+01:00 mx postfix/cleanup[15248]: 4XvRwj2jtRHz1: message-id=<fd2dd0c2f6fe@gestoria.example.org>
+2026-12-11T12:44:41.137952+01:00 mx postfix/qmgr[1187]: 4XvRwj2jtRHz1: from=<gestoria@gestoria.example.org>, size=16566, nrcpt=1 (queue active)
+2026-12-11T12:44:41.207952+01:00 mx dovecot: lmtp(luis@example.com)<15254><4X9R4QNsmQTz3>: sieve: msgid=<fd2dd0c2f6fe@gestoria.example.org>: stored mail into mailbox 'INBOX'
+2026-12-11T12:44:41.219952+01:00 mx postfix/lmtp[15252]: 4XvRwj2jtRHz1: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-11T12:44:41.228952+01:00 mx postfix/qmgr[1187]: 4XvRwj2jtRHz1: removed
+2026-12-11T14:45:02.645501+01:00 mx postfix/smtpd[11108]: connect from mail.cliente12.example.org[198.51.100.59]
+2026-12-11T14:45:02.955501+01:00 mx postfix/smtpd[11108]: 4XbgGnjHZrFz2: client=mail.cliente12.example.org[198.51.100.59]
+2026-12-11T14:45:03.050501+01:00 mx postfix/cleanup[11111]: 4XbgGnjHZrFz2: message-id=<c0a254649edd@cliente12.example.org>
+2026-12-11T14:45:03.090501+01:00 mx postfix/qmgr[1187]: 4XbgGnjHZrFz2: from=<cliente12@cliente12.example.org>, size=23122, nrcpt=1 (queue active)
+2026-12-11T14:45:03.160501+01:00 mx dovecot: lmtp(nuria@example.com)<11117><4XmwfMy8tg7z8>: sieve: msgid=<c0a254649edd@cliente12.example.org>: stored mail into mailbox 'INBOX'
+2026-12-11T14:45:03.172501+01:00 mx postfix/lmtp[11115]: 4XbgGnjHZrFz2: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-11T14:45:03.181501+01:00 mx postfix/qmgr[1187]: 4XbgGnjHZrFz2: removed
+2026-12-11T15:20:19.827892+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=10.0.0.31, lip=192.0.2.25, mpid=16484, TLS, session=<XSuLCmWkDAqr>
+2026-12-11T15:26:45.444307+01:00 mx dovecot: imap-login: Login: user=<nuria@example.com>, method=PLAIN, rip=10.0.0.38, lip=192.0.2.25, mpid=22177, TLS, session=<kUy9tn/mO1d2>
+2026-12-11T15:30:22.967943+01:00 mx dovecot: imap-login: Login: user=<luis@example.com>, method=PLAIN, rip=10.0.0.34, lip=192.0.2.25, mpid=16117, TLS, session=<5LstaZVVqlU8>
+2026-12-11T16:50:52.481549+01:00 mx postfix/smtpd[12065]: connect from mail.cliente40.example.org[198.51.100.57]
+2026-12-11T16:50:52.791549+01:00 mx postfix/smtpd[12065]: 4XWH00DZN4Lz1: client=mail.cliente40.example.org[198.51.100.57]
+2026-12-11T16:50:52.886549+01:00 mx postfix/cleanup[12068]: 4XWH00DZN4Lz1: message-id=<4286e87d8fb2@cliente40.example.org>
+2026-12-11T16:50:52.926549+01:00 mx postfix/qmgr[1187]: 4XWH00DZN4Lz1: from=<cliente40@cliente40.example.org>, size=9112, nrcpt=1 (queue active)
+2026-12-11T16:50:52.996549+01:00 mx dovecot: lmtp(nuria@example.com)<12074><4XMhBlvxpdjz4>: sieve: msgid=<4286e87d8fb2@cliente40.example.org>: stored mail into mailbox 'INBOX'
+2026-12-11T16:50:53.008549+01:00 mx postfix/lmtp[12072]: 4XWH00DZN4Lz1: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-11T16:50:53.017549+01:00 mx postfix/qmgr[1187]: 4XWH00DZN4Lz1: removed
+2026-12-11T16:57:41.790336+01:00 mx postfix/smtpd[18777]: connect from mail.gestoria.example.org[198.51.100.65]
+2026-12-11T16:57:42.100336+01:00 mx postfix/smtpd[18777]: 4XTwvxjfDLXz7: client=mail.gestoria.example.org[198.51.100.65]
+2026-12-11T16:57:42.195336+01:00 mx postfix/cleanup[18780]: 4XTwvxjfDLXz7: message-id=<93556982bd43@gestoria.example.org>
+2026-12-11T16:57:42.235336+01:00 mx postfix/qmgr[1187]: 4XTwvxjfDLXz7: from=<gestoria@gestoria.example.org>, size=41512, nrcpt=1 (queue active)
+2026-12-11T16:57:42.305336+01:00 mx dovecot: lmtp(luis@example.com)<18786><4XbWr5xGtvnz9>: sieve: msgid=<93556982bd43@gestoria.example.org>: stored mail into mailbox 'INBOX'
+2026-12-11T16:57:42.317336+01:00 mx postfix/lmtp[18784]: 4XTwvxjfDLXz7: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-11T16:57:42.326336+01:00 mx postfix/qmgr[1187]: 4XTwvxjfDLXz7: removed
+2026-12-13T23:41:35.271503+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=203.0.113.140, lip=192.0.2.25, mpid=26947, TLS, session=<cVmrMPlTU/o9>
+2026-12-14T08:12:28.668781+01:00 mx dovecot: imap-login: Login: user=<luis@example.com>, method=PLAIN, rip=10.0.0.34, lip=192.0.2.25, mpid=27562, TLS, session=<dG50VjfnRw2V>
+2026-12-14T08:13:44.200028+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=10.0.0.31, lip=192.0.2.25, mpid=20204, TLS, session=<QkEig9sMW+zy>
+2026-12-14T08:21:01.130605+01:00 mx dovecot: imap-login: Login: user=<nuria@example.com>, method=PLAIN, rip=10.0.0.38, lip=192.0.2.25, mpid=19474, TLS, session=<pMMPVdbZQzcJ>
+2026-12-14T09:11:21.483274+01:00 mx postfix/smtpd[23823]: connect from mail.gestoria.example.org[198.51.100.65]
+2026-12-14T09:11:21.793274+01:00 mx postfix/smtpd[23823]: 4XBpqTMlX9Cz2: client=mail.gestoria.example.org[198.51.100.65]
+2026-12-14T09:11:21.888274+01:00 mx postfix/cleanup[23826]: 4XBpqTMlX9Cz2: message-id=<39b0ff5b5c91@gestoria.example.org>
+2026-12-14T09:11:21.928274+01:00 mx postfix/qmgr[1187]: 4XBpqTMlX9Cz2: from=<gestoria@gestoria.example.org>, size=31295, nrcpt=1 (queue active)
+2026-12-14T09:11:21.998274+01:00 mx dovecot: lmtp(marta@example.com)<23832><4XMMmBFHW58z2>: sieve: msgid=<39b0ff5b5c91@gestoria.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T09:11:22.010274+01:00 mx postfix/lmtp[23830]: 4XBpqTMlX9Cz2: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-14T09:11:22.019274+01:00 mx postfix/qmgr[1187]: 4XBpqTMlX9Cz2: removed
+2026-12-14T09:12:25.136251+01:00 mx postfix/smtpd[12831]: connect from mail.example-net.example.org[203.0.113.72]
+2026-12-14T09:12:25.446251+01:00 mx postfix/smtpd[12831]: 4XpM1y3kQDz8: client=mail.example-net.example.org[203.0.113.72]
+2026-12-14T09:12:25.541251+01:00 mx postfix/cleanup[12834]: 4XpM1y3kQDz8: message-id=<b81f0c2e@example-net.example.org>
+2026-12-14T09:12:25.581251+01:00 mx postfix/qmgr[1187]: 4XpM1y3kQDz8: from=<facturacion@example-net.example.org>, size=2436, nrcpt=1 (queue active)
+2026-12-14T09:12:25.651251+01:00 mx dovecot: lmtp(marta@example.com)<12840><4XMlJC3mCLjz4>: sieve: msgid=<b81f0c2e@example-net.example.org>: forwarded to <copia@vps71.example.org>
+2026-12-14T09:12:25.656251+01:00 mx dovecot: lmtp(marta@example.com)<12840><4XzB1738pn6z9>: sieve: msgid=<b81f0c2e@example-net.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T09:12:25.668251+01:00 mx postfix/lmtp[12838]: 4XpM1y3kQDz8: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-14T09:12:25.677251+01:00 mx postfix/qmgr[1187]: 4XpM1y3kQDz8: removed
+2026-12-14T09:12:25.968251+01:00 mx postfix/qmgr[1187]: 4Xfynrww8D6z3: from=<facturacion@example-net.example.org>, size=2848, nrcpt=1 (queue active)
+2026-12-14T09:12:26.788251+01:00 mx postfix/smtp[12843]: 4Xfynrww8D6z3: to=<copia@vps71.example.org>, relay=vps71.example.org[203.0.113.71]:25, delay=0.8, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued)
+2026-12-14T09:12:26.798251+01:00 mx postfix/qmgr[1187]: 4Xfynrww8D6z3: removed
+2026-12-14T09:20:40.002614+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=203.0.113.140, lip=192.0.2.25, mpid=2634, TLS, session=<BEQs5G/JWwxO>
+2026-12-14T10:10:43.660518+01:00 mx postfix/smtpd[29601]: connect from mail.cliente12.example.org[198.51.100.59]
+2026-12-14T10:10:43.970518+01:00 mx postfix/smtpd[29601]: 4XG0BtxN1X6z2: client=mail.cliente12.example.org[198.51.100.59]
+2026-12-14T10:10:44.065518+01:00 mx postfix/cleanup[29604]: 4XG0BtxN1X6z2: message-id=<ab5d382930fb@cliente12.example.org>
+2026-12-14T10:10:44.105518+01:00 mx postfix/qmgr[1187]: 4XG0BtxN1X6z2: from=<cliente12@cliente12.example.org>, size=21917, nrcpt=1 (queue active)
+2026-12-14T10:10:44.175518+01:00 mx dovecot: lmtp(nuria@example.com)<29610><4X43L4sbCNRz6>: sieve: msgid=<ab5d382930fb@cliente12.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T10:10:44.187518+01:00 mx postfix/lmtp[29608]: 4XG0BtxN1X6z2: to=<nuria@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <nuria@example.com> Saved)
+2026-12-14T10:10:44.196518+01:00 mx postfix/qmgr[1187]: 4XG0BtxN1X6z2: removed
+2026-12-14T11:03:07.715070+01:00 mx postfix/smtpd[10729]: connect from salida3.envios.example.org[198.51.100.180]
+2026-12-14T11:03:08.025070+01:00 mx postfix/smtpd[10729]: 4XpPf06vT2z5: client=salida3.envios.example.org[198.51.100.180]
+2026-12-14T11:03:08.120070+01:00 mx postfix/cleanup[10732]: 4XpPf06vT2z5: message-id=<camp-2026-12.20418@envios.example.org>
+2026-12-14T11:03:08.160070+01:00 mx postfix/qmgr[1187]: 4XpPf06vT2z5: from=<rebotes+20418@envios.example.org>, size=1719, nrcpt=1 (queue active)
+2026-12-14T11:03:08.230070+01:00 mx dovecot: lmtp(marta@example.com)<10738><4XBg9Jjzw0Fz2>: sieve: msgid=<camp-2026-12.20418@envios.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T11:03:08.242070+01:00 mx postfix/lmtp[10736]: 4XpPf06vT2z5: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-14T11:03:08.251070+01:00 mx postfix/qmgr[1187]: 4XpPf06vT2z5: removed
+2026-12-14T11:27:04.142366+01:00 mx postfix/smtpd[28939]: connect from mail.gestoria.example.org[198.51.100.65]
+2026-12-14T11:27:04.452366+01:00 mx postfix/smtpd[28939]: 4XcRvPXMk8hz7: client=mail.gestoria.example.org[198.51.100.65]
+2026-12-14T11:27:04.547366+01:00 mx postfix/cleanup[28942]: 4XcRvPXMk8hz7: message-id=<9d07b878ab7e@gestoria.example.org>
+2026-12-14T11:27:04.587366+01:00 mx postfix/qmgr[1187]: 4XcRvPXMk8hz7: from=<gestoria@gestoria.example.org>, size=7856, nrcpt=1 (queue active)
+2026-12-14T11:27:04.657366+01:00 mx dovecot: lmtp(marta@example.com)<28948><4XF4HxtVXTVz3>: sieve: msgid=<9d07b878ab7e@gestoria.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T11:27:04.669366+01:00 mx postfix/lmtp[28946]: 4XcRvPXMk8hz7: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-14T11:27:04.678366+01:00 mx postfix/qmgr[1187]: 4XcRvPXMk8hz7: removed
+2026-12-14T12:08:56.669351+01:00 mx postfix/smtpd[16371]: connect from mail.cliente40.example.org[198.51.100.57]
+2026-12-14T12:08:56.979351+01:00 mx postfix/smtpd[16371]: 4XW2mlD18GSz3: client=mail.cliente40.example.org[198.51.100.57]
+2026-12-14T12:08:57.074351+01:00 mx postfix/cleanup[16374]: 4XW2mlD18GSz3: message-id=<34c3ee5403ad@cliente40.example.org>
+2026-12-14T12:08:57.114351+01:00 mx postfix/qmgr[1187]: 4XW2mlD18GSz3: from=<cliente40@cliente40.example.org>, size=5670, nrcpt=1 (queue active)
+2026-12-14T12:08:57.184351+01:00 mx dovecot: lmtp(luis@example.com)<16380><4XGyq3TX9pbz5>: sieve: msgid=<34c3ee5403ad@cliente40.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T12:08:57.196351+01:00 mx postfix/lmtp[16378]: 4XW2mlD18GSz3: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-14T12:08:57.205351+01:00 mx postfix/qmgr[1187]: 4XW2mlD18GSz3: removed
+2026-12-14T13:12:23.765394+01:00 mx postfix/smtpd[30779]: connect from mail.cliente12.example.org[198.51.100.59]
+2026-12-14T13:12:24.075394+01:00 mx postfix/smtpd[30779]: 4XQhQZ1hK8kz9: client=mail.cliente12.example.org[198.51.100.59]
+2026-12-14T13:12:24.170394+01:00 mx postfix/cleanup[30782]: 4XQhQZ1hK8kz9: message-id=<75091aa35811@cliente12.example.org>
+2026-12-14T13:12:24.210394+01:00 mx postfix/qmgr[1187]: 4XQhQZ1hK8kz9: from=<cliente12@cliente12.example.org>, size=6085, nrcpt=1 (queue active)
+2026-12-14T13:12:24.280394+01:00 mx dovecot: lmtp(marta@example.com)<30788><4XJSfNDhzlWz5>: sieve: msgid=<75091aa35811@cliente12.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T13:12:24.292394+01:00 mx postfix/lmtp[30786]: 4XQhQZ1hK8kz9: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-14T13:12:24.301394+01:00 mx postfix/qmgr[1187]: 4XQhQZ1hK8kz9: removed
+2026-12-14T13:17:14.440646+01:00 mx postfix/smtpd[22499]: connect from mail.gestoria.example.org[198.51.100.65]
+2026-12-14T13:17:14.750646+01:00 mx postfix/smtpd[22499]: 4XX7QCDgcgwz1: client=mail.gestoria.example.org[198.51.100.65]
+2026-12-14T13:17:14.845646+01:00 mx postfix/cleanup[22502]: 4XX7QCDgcgwz1: message-id=<a4aa07037b2a@gestoria.example.org>
+2026-12-14T13:17:14.885646+01:00 mx postfix/qmgr[1187]: 4XX7QCDgcgwz1: from=<gestoria@gestoria.example.org>, size=28070, nrcpt=1 (queue active)
+2026-12-14T13:17:14.955646+01:00 mx dovecot: lmtp(luis@example.com)<22508><4XLvQbVTYFnz9>: sieve: msgid=<a4aa07037b2a@gestoria.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T13:17:14.967646+01:00 mx postfix/lmtp[22506]: 4XX7QCDgcgwz1: to=<luis@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <luis@example.com> Saved)
+2026-12-14T13:17:14.976646+01:00 mx postfix/qmgr[1187]: 4XX7QCDgcgwz1: removed
+2026-12-14T15:11:30.538753+01:00 mx dovecot: imap-login: Login: user=<nuria@example.com>, method=PLAIN, rip=10.0.0.38, lip=192.0.2.25, mpid=7837, TLS, session=<sVXXSjE+Gl7a>
+2026-12-14T15:28:33.946414+01:00 mx dovecot: imap-login: Login: user=<marta@example.com>, method=PLAIN, rip=10.0.0.31, lip=192.0.2.25, mpid=16507, TLS, session=<euQVRwKY4WaT>
+2026-12-14T15:39:35.143520+01:00 mx dovecot: imap-login: Login: user=<luis@example.com>, method=PLAIN, rip=10.0.0.34, lip=192.0.2.25, mpid=12260, TLS, session=<a8XNoSQoEEzX>
+2026-12-14T16:40:49.194750+01:00 mx postfix/smtpd[15988]: connect from mail.gestoria.example.org[198.51.100.65]
+2026-12-14T16:40:49.504750+01:00 mx postfix/smtpd[15988]: 4XCkFnczS6kz2: client=mail.gestoria.example.org[198.51.100.65]
+2026-12-14T16:40:49.599750+01:00 mx postfix/cleanup[15991]: 4XCkFnczS6kz2: message-id=<9d7e70f6d34f@gestoria.example.org>
+2026-12-14T16:40:49.639750+01:00 mx postfix/qmgr[1187]: 4XCkFnczS6kz2: from=<gestoria@gestoria.example.org>, size=37990, nrcpt=1 (queue active)
+2026-12-14T16:40:49.709750+01:00 mx dovecot: lmtp(marta@example.com)<15997><4X9mWN6Mch9z9>: sieve: msgid=<9d7e70f6d34f@gestoria.example.org>: stored mail into mailbox 'INBOX'
+2026-12-14T16:40:49.721750+01:00 mx postfix/lmtp[15995]: 4XCkFnczS6kz2: to=<marta@example.com>, relay=mx.example.com[private/dovecot-lmtp], delay=0.6, dsn=2.0.0, status=sent (250 2.0.0 <marta@example.com> Saved)
+2026-12-14T16:40:49.730750+01:00 mx postfix/qmgr[1187]: 4XCkFnczS6kz2: removed
